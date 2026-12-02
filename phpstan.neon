@@ -1,4 +1,4 @@
 parameters:
-  excludePaths:
-    - ./vendor
+  paths:
+    - src
   level: 3
