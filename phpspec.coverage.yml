@@ -1,0 +1,16 @@
+extensions:
+  FriendsOfPhpSpec\PhpSpec\CodeCoverage\CodeCoverageExtension:
+    format:
+      - text
+      - clover
+    output:
+      clover: build/coverage/clover.xml
+    whitelist:
+      - src
+suites:
+  Core:
+    namespace: Circlical\Laminas\Doctrine
+    spec_prefix: Spec
+    src_path: src
+    spec_path: tests
+formatter.name: pretty
